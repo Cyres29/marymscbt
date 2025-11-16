@@ -7,12 +7,12 @@ from pyrogram import filters
 load_dotenv()
 
 # ── Core bot config ────────────────────────────────────────────────────────────
-API_ID = int(getenv("API_ID", "28806995"))
-API_HASH = getenv("API_HASH", "5b8ad8084027efd99c5a522fe655d682")
-BOT_TOKEN = getenv("BOT_TOKEN", "8593530555:AAGwenPE9nSZ4R2Ujgi1mq6sL9sHn4Zkt2U")
+API_ID = int(getenv("API_ID", "37599631"))
+API_HASH = getenv("API_HASH", "4a239d809164e3429a9c5e34fad0a9f0")
+BOT_TOKEN = getenv("BOT_TOKEN", "8593530555:AAH-mxTgF67mEXy8lYXx9Sfmt4ejyZSwcaw")
 
-OWNER_ID = int(getenv("OWNER_ID", "1123982"))
-OWNER_USERNAME = getenv("OWNER_USERNAME", "@M4rrym3")
+OWNER_ID = int(getenv("OWNER_ID", "8296595828"))
+OWNER_USERNAME = getenv("OWNER_USERNAME", "@Sethaleen")
 BOT_USERNAME = getenv("BOT_USERNAME", "@AstraChatMusic_bot")
 BOT_NAME = getenv("BOT_NAME", "AstraChatMusic")
 ASSUSERNAME = getenv("ASSUSERNAME", "astramusic")
@@ -30,7 +30,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", "1288490189"))
 PLAYLIST_FETCH_LIMIT = int(getenv("PLAYLIST_FETCH_LIMIT", "30"))
 
 # ── External APIs ──────────────────────────────────────────────────────────────
-COOKIE_URL = getenv("COOKIE_URL", "https://batbin.me/ponderers")  # required (paste link)
+COOKIE_URL = getenv("COOKIE_URL", "https://batbin.me/instarring")  # required (paste link)
 API_URL = getenv("API_URL")        # optional
 VIDEO_API_URL = getenv("VIDEO_API_URL")  # optional
 API_KEY = getenv("API_KEY")        # optional
@@ -46,8 +46,8 @@ UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "Master")
 GIT_TOKEN = getenv("GIT_TOKEN")  # needed if repo is private
 
 # ── Support links ──────────────────────────────────────────────────────────────
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/CertifiedNetwork")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/CertifiedDiscussion")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/astraachatts")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/Astrachatts")
 
 # ── Assistant auto-leave ───────────────────────────────────────────────────────
 AUTO_LEAVING_ASSISTANT = False
@@ -61,7 +61,7 @@ SPOTIFY_CLIENT_ID = getenv("SPOTIFY_CLIENT_ID", "22b6125bfe224587b722d6815002db2
 SPOTIFY_CLIENT_SECRET = getenv("SPOTIFY_CLIENT_SECRET", "c9c63c6fbf2f467c8bc68624851e9773")
 
 # ── Session strings (optional) ─────────────────────────────────────────────────
-STRING1 = getenv("STRING_SESSION")
+STRING1 = getenv("STRING_SESSION", "BAI9uY8AMp0cC8PMbORM30Nhvgs3Vcun-fk_babdtQUjrijNJ8o5gSSXqYq4h6hSydU4J8CoxjNd8abWmRfJWckCFTxaJPjOWpc4PGDVO4cRjZ3Tda9JRQLMHF5Jg3pwMBVD4ub5sd1lx0lBvxCMBrOnx_wSMkewDfFLjMnVyZy1GHbXD2CB3gbm_CWRWOHPn4yqQd9zXGKaX-UowNcqFnFqbOD5A8BLfJKsoWupKT_lDWtdWbnHcac0cR89V5uw18O2ymxLxVzABXyn2LCTWjTy-3Iq5cbf4oPlGsmL20NUMpYgQVPBBRdCkRI4DNGuoIy1N53_JUOZHnLs9Y7DHgSeqTB_PwAAAAIANt67AQ")
 STRING2 = getenv("STRING_SESSION2")
 STRING3 = getenv("STRING_SESSION3")
 STRING4 = getenv("STRING_SESSION4")
